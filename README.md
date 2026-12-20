@@ -4,14 +4,14 @@ A tiny USB-C CO₂ monitor for laptops. Plug it into the side of a MacBook and r
 
 **[A0 is routed in KiCad](hardware/).** The first prototype uses a Sensirion SCD40 or SCD41 and an MCP2221A USB–I²C bridge. Check fit of the direct USB-C plug before fabrication. A vented housing and menu-bar app are planned.
 
-[Board and parts](hardware/README.md) · [Schematic](hardware/schematic.svg) · [A0 heat and breath assumptions](hardware/analysis.md)
+[Five-board budget and compact layout](hardware/study/) · [Board and parts](hardware/README.md) · [Schematic](hardware/schematic.svg) · [A0 heat and breath assumptions](hardware/analysis.md)
 
 ![Portside simulations showing sensor temperature over time and modeled excess CO₂ by nose position](results/overview.svg)
 
 ## What to prototype first
 
 - **Test the sampling location before ordering assembled boards.** In the model, changing the downward breath angle from 40° to 50° moves the upright result from under 1 to roughly 460 ppm above the room. An accurate sensor can still sample the wrong air.
-- **Compare the original study geometries.** With a simulated 26 → 40 °C port cycle, narrowing the copper path and cutting a PCB slot reduces the sensor temperature swing by 42%. The same board runs 1.9 °C warmer at idle. The routed A0 has a shorter copper path across the slot. Its [updated model](hardware/analysis.md) gives about 7 °C swing.
+- **Compare the original study geometries.** With a simulated 26 → 40 °C port cycle, narrowing the copper path and cutting a PCB slot reduces the sensor temperature swing by 42%. The same board runs 1.9 °C warmer at idle. The routed A0 has a shorter copper path across the slot. The [enclosed approximation](hardware/analysis.md) gives about 7 °C swing and the [bare-board copper model](hardware/study/) gives 2.3 °C. Both need measurements.
 - **Keep a desk position available for comparison.** Moving 15 mm toward the hinge gave little benefit in the sweep. Test a USB hub farther to the side if direct plug-in fails.
 
 These are uncalibrated scenarios. The heat model outputs temperature. Converting it to CO₂ error takes a reference test. The breath model estimates local enrichment above a fixed background and omits room recirculation.

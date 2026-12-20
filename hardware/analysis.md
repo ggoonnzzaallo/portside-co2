@@ -1,5 +1,7 @@
 # A0 sensitivity check
 
+[Review the assembly estimate, shorter layout and bare-board thermal model](study/README.md)
+
 Run `node hardware/sensitivity.js` from the repository root. This calculation reuses the [screening model](../docs/model.md) and separates the impacts of air composition, warm air and heat conducted through the plug. None of the temperatures or concentrations below are personal measurements.
 
 ## Why the top view appeared to line up

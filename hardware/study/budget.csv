@@ -1,0 +1,21 @@
+Item,Qty,USD each,USD extended
+"Bare PCBs, four layers, ENIG, 32 x 14 x 0.8 mm",1,18.8,18.8000
+Standard setup,1,25.56,25.5600
+Stencil,1,8.21,8.2100
+Feeders,10,1.53,15.3000
+Rigid fixtures,2,8.21,16.4200
+X-ray inspection,5,1.64,8.2000
+Placement review,1,0.45,0.4500
+Packing rounded,1,0.5,0.5000
+Approximate SMT joints,400,0.0016,0.6400
+J1 HRO TYPE-C-31-G-03 C840338,5,0.9248,4.6240
+U1 MCP2221A-I/ST C130462,5,3.4223,17.1115
+U2 TLV75533PDBVR C404027,5,0.1212,0.6060
+D1 USBLC6-2SC6 C7519,5,0.1614,0.8070
+R1-R5 and C1-C4 allowance,5,0.1,0.5000
+Common subtotal,,,117.7285
+
+Install one U3 option,USD per sensor,USD per board incl fees,USD for five excl delivery
+SCD40-D-R2 C3659421,15.8185,39.36,196.82
+SCD41-D-R1 C3659362,21.0935,44.64,223.20
+SCD41-D-R2 C3659294 (unavailable),19.3416,42.89,214.44

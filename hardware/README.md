@@ -1,5 +1,7 @@
 # Portside A0
 
+[Review the assembly estimate, shorter layout and bare-board thermal model](study/README.md)
+
 **Routed prototype. Hold fabrication for connector fit.** Open [Portside-A0.kicad_pro](Portside-A0.kicad_pro) with KiCad 10. Install the stock footprints and 3D models, and keep this directory together. For [Backplane](https://github.com/BackplaneWorks/Backplane), add this directory as an existing KiCad project. This revision was verified in KiCad 10.0.8.
 
 ![A0 board with the plug on the left and the sensor to the right of the slot](Portside-A0.png)
