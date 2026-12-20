@@ -1,0 +1,1 @@
+/* Register access only. No WCH peripheral wrapper modules pulled in. */
