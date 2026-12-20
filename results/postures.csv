@@ -1,0 +1,9 @@
+"case","route","height_m","back_m","volume_L","tilt_deg","yaw_deg","crosswind_m_s","face_to_sensor_m","direct_excess_ppm","after_180s_ppm","refined_excess_ppm","touches_plane"
+"Upright","nose",0.47,0.2,0.66,45,0,0,0.61284,37.53886,35.66991,36.54198,false
+"Leaning in","nose",0.32,0.09,0.66,45,0,0,0.43734,912.66437,867.22549,903.82922,true
+"Quiet, 0.50 L","nose",0.47,0.2,0.5,45,0,0,0.61284,0.08157,0.07751,0.075,false
+"Turned left","nose",0.32,0.09,0.66,45,-20,0,0.43734,270.68335,257.20682,268.92113,true
+"Deeper breaths","nose",0.47,0.2,1,45,0,0,0.61284,578.77101,549.9557,574.88263,true
+"Across desk","nose",0.47,0.2,0.66,45,0,-0.08,0.61284,0.36628,0.34804,0.36039,false
+"Mouth, forward","mouth",0.47,0.2,0.66,14,0,0,0.61284,0,0,0,false
+"Mouth, down left","mouth",0.32,0.09,0.66,48,-30,0,0.43734,4023.13145,3822.83153,3990.45315,true

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portside · USB-C CO₂ simulator</title>
+<style>
+:root{--ink:#122f39;--muted:#506970;--teal:#00796f;--coral:#bc4823;--line:#d9e4e2;--wash:#e6f4f1}
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f3;color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1240px;margin:auto;padding:24px 3vw 40px}
+header,.row,.meter,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #cbdad7;padding-bottom:15px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.5px}
+.logo{width:36px;height:24px;background:var(--teal);border-radius:8px;display:grid;place-content:center}
+.logo:after{content:"";width:17px;height:5px;border-radius:5px;border:2px solid white}
+small,.kicker{font-size:11px;color:var(--teal);font-weight:750;text-transform:uppercase;letter-spacing:1.4px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(30px,3.5vw,48px);line-height:1.12;letter-spacing:-.045em;margin:26px 0 9px}
+p{color:var(--muted)}
+h2{font-size:23px;letter-spacing:-.55px;margin:4px 0}
+h3{font-size:17px;letter-spacing:-.3px;margin:4px 0}
+.intro{max-width:900px;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+section,aside{background:white;border:1px solid var(--line);border-radius:17px;padding:22px 24px;min-width:0}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0 8px}
+big{display:block;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.04em;font-weight:680;line-height:1.24;color:var(--teal)}
+.warm{color:var(--coral)}
+label,button,select,.metrics span,.note,footer{font-size:14px}
+.metrics span,.note,footer{color:var(--muted)}
+.chart{margin:10px -6px}
+svg{display:block;width:100%;height:auto}
+button,select{font-family:inherit;font-weight:550;background:#fff;color:var(--ink);border:1px solid #bdd1cd;padding:7px 11px;border-radius:9px;cursor:pointer;max-width:100%}
+button:hover,button[aria-pressed="true"]{color:var(--teal);border-color:var(--teal);background:var(--wash)}
+input{accent-color:var(--teal);width:100%;margin:7px 0 0;cursor:pointer}
+.controls{border-top:1px solid var(--line);padding-top:16px;margin-top:15px}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:15px 20px;margin-top:16px}
+label{display:block;min-width:0}
+label span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px}
+output{font-weight:650;color:var(--teal)}
+nav{flex-wrap:wrap;justify-content:flex-start;gap:7px}
+nav button{font-size:13px;padding:6px 10px}
+.box{padding:12px 14px;background:#f1f6f5;border-radius:9px;min-height:70px;font-size:14px}
+.box b{color:var(--teal)}
+.note{margin-top:17px}
+.note a,footer a{color:var(--teal)}
+select{margin-top:5px}
+aside{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.meter{font-size:14px;margin:10px 0;display:grid;grid-template-columns:124px auto 78px}
+.track{height:11px;background:#ecf2f1;border-radius:4px;overflow:hidden}
+.track i{display:block;background:var(--coral);height:100%}
+.meter:last-child i{background:var(--teal)}
+.meter strong{text-align:right}
+footer{margin-top:20px}
+@media(max-width:940px){.grid,aside{grid-template-columns:1fr}main{max-width:670px}aside{gap:12px}}
+@media(max-width:550px){section,aside{padding:17px 15px}.pairs{gap:13px}header .kicker{display:none}main{padding-top:14px}.brand{font-size:18px}.metrics span{font-size:12px}big{font-size:24px}.meter{grid-template-columns:105px auto 69px;font-size:13px}.intro{font-size:15px}h2{font-size:21px}nav{gap:4px}nav button{font-size:12px;padding:6px 8px}.row{align-items:flex-start;flex-wrap:wrap}}
+@media print{.grid{grid-template-columns:1fr 1fr}main{max-width:none}.controls,button{display:none}section{padding:10px}aside{break-inside:avoid}body{font-size:12px}}
+</style>
+</head>
+<body><main>
+<header><div class="brand"><span class="logo"></span>Portside <span class="kicker">/ USB-C CO₂</span></div><div class="kicker">01 &nbsp; Prototype study</div><button id="reset">Reset all</button></header>
+<h1>Can a laptop measure room CO₂?</h1>
+<p class="intro">Try a warmer USB-C port or lean over the keyboard. The left model predicts sensor temperature. The right estimates how much exhaled CO₂ reaches the inlet. Both use assumed conditions for a 13-inch M2 Air.</p>
+<noscript>This simulator needs JavaScript. Open this file locally in a browser or see the static chart in the repository.</noscript>
+<div class="grid">
+<section><small>01 &nbsp; Board layout</small>
+<h2>Heat from the Mac</h2>
+<p>Sensor temperature change from idle to load</p>
+<div class="metrics" aria-live="polite"><div><big class="warm" id="solid"></big><span>Full copper</span></div><div><big id="slot"></big><span>Slotted PCB</span></div></div>
+<div class="chart" id="heatChart"></div>
+<div class="box" id="heatNote"></div>
+<div class="controls">
+<h3>Set the thermal conditions</h3>
+<div class="pairs" id="heatControls"></div>
+<label style="margin-top:14px">Sensor power at 3.3 V<br>
+<select id="power"><option value="0.0495">49.5 mW · every 5 seconds</option><option value="0.01056">10.6 mW · every 30 seconds</option></select></label>
+</div>
+<p class="note">Room at 22 °C. The assumed port temperature ramps over several minutes. The slot leaves a narrow bridge of copper and fiberglass. Changing sensor power affects this panel only.</p>
+<p class="note"><b>CO₂ error from heat remains unknown.</b> It takes a controlled gas test to translate degrees into ppm. The SCD40 temperature offset adjusts its temperature and humidity outputs.</p>
+</section>
+<section><small>02 &nbsp; Sensor position</small>
+<h2>Breath at the inlet</h2>
+<p>Extra CO₂ above a steady 700 ppm room</p>
+<div class="metrics" aria-live="polite"><div><big id="excess"></big><span>Sustained local excess</span></div><div><big id="reading"></big><span>Extra indicated after 3 min</span></div></div>
+<div class="chart" id="mapChart"></div>
+<div class="box" id="breathNote"></div>
+<div class="controls">
+<nav aria-label="Breathing examples"><button id="up">Upright</button><button id="lean">Lean in</button><button id="quiet">Shallow</button><button id="deep">Deep</button></nav>
+<div class="pairs" id="breathControls"></div>
+<label style="margin-top:14px">Inlet location<br><select id="where"><option value="port">Left port · 17 cm from center</option><option value="rear">15 mm closer to hinge</option><option value="desk">On desk · 55 cm left of center</option></select></label>
+</div>
+<p class="note">The dot is your chosen posture. Measure height above the desk and setback toward you from the laptop’s front edge. Negative aim or draft points left. Presets reset all six sliders.</p>
+<p class="note">Two warm nasal jets, one four-second cycle and a flat desk. A 60-second response smooths short peaks. It retains sustained local bias. This model omits recirculation and heat-driven air currents around the Mac.</p>
+</section>
+</div>
+<aside><div><small>03 &nbsp; Fixed scenario sweep</small><h2>How much does placement help?</h2><p>Count of cases above +50 ppm from breath across two postures, three breath volumes, five angles, three head turns, three drafts and three air-mixing rates. Each combination counts once. These counts are independent of the sliders and do not estimate real-world odds.</p></div><div id="bars"></div></aside>
+<footer>Screening estimates only. No hardware measurements or full CFD. &nbsp; <a href="https://github.com/ggoonnzzaallo/portside-co2/blob/main/docs/model.md">Model assumptions, sources and test plan ↗</a></footer>
+</main>
+<script>
+/*MODEL*/
+/*CHARTS*/
+const counts=/*COUNTS*/;
+const el=id=>document.getElementById(id), chart=charts(Portside);
+const fixed=(x,d=1)=>x.toFixed(d), deg=x=>fixed(x)+' °C';
+const ppm=x=>x<.5?'&lt;1 ppm':'+'+Math.round(x).toLocaleString('en-US')+' ppm';
+const controls=[
+ ['idle','Idle port',23,30,1,26,' °C',0],['hot','Loaded port',31,48,1,40,' °C',0],
+ ['contact','Plug coupling',8,80,1,25,' mW/K',0],['cool','Air cooling',.7,1.4,.05,1,'×',2],
+ ['height','Nose height',25,60,1,47,' cm',0],['back','Setback',5,35,1,20,' cm',0],
+ ['tilt','Down angle',30,65,1,45,'°',0],['yaw','Head turn',-35,35,1,0,'°',0],
+ ['volume','Per breath',.35,1,.01,.66,' L',2],['wind','Draft',-10,10,1,0,' cm/s',0]
+];
+const v=id=>Number(el(id).value);
+function renderHeat(){
+ const p={...Portside.defaults,hot:v('hot'),idle:v('idle'),contact:v('contact')/1000,convection:v('cool'),sensorW:v('power')};
+ const a=Portside.thermal(p,false),b=Portside.thermal(p);
+ el('heatChart').innerHTML=chart.heat(p);
+ el('solid').textContent=deg(a.swing);
+ el('slot').textContent=deg(b.swing);
+ const diff=b.idle-a.idle;
+ el('heatNote').innerHTML='The slot cuts the swing by <b>'+Math.round((1-b.swing/a.swing)*100)+'%</b>. At idle it runs '+deg(Math.abs(diff))+(diff>=0?' warmer':' cooler')+'. Under load the sensor reaches '+deg(b.loaded)+' with the slot and '+deg(a.loaded)+' without it.';
+}
+const presets={up:[47,20,45,0,.66,0],lean:[32,9,45,0,.66,0],quiet:[47,20,45,0,.5,0],deep:[47,20,45,0,1,0]};
+function renderBreath(){
+ const pos=el('where').value;
+ const p={...Portside.defaults,height:v('height')/100,back:v('back')/100,volume:v('volume'),wind:v('wind')/100,tilt:v('tilt'),yaw:v('yaw'),sensorX:pos==='desk'?-.55:-.17,portY:pos==='rear'?.18:.165};
+ const b=Portside.breath(p),total=p.background+b.indicated;
+ for(const [k,values] of Object.entries(presets))el(k).setAttribute('aria-pressed',String(values.every((n,i)=>v(controls[i+4][0])===n)));
+ el('mapChart').innerHTML=chart.map(p);
+ for(const [key,x] of [['excess',b.extra],['reading',b.indicated]]){
+   el(key).innerHTML=ppm(x);
+   el(key).className=x>50?'warm':'';
+ }
+ el('breathNote').innerHTML='Nose to inlet ≈ '+Math.round(b.distance*100)+' cm. After three minutes, a 700 ppm room could read <b>'+Math.round(total).toLocaleString('en-US')+' ppm</b>.'+(total>2000?' Above the SCD40 specified accuracy range.':' Try changing the down angle by 5°.');
+}
+function updateLabels(){
+ for(const [id,label,min,max,step,start,unit,digits] of controls)el(id+'Value').textContent=fixed(v(id),digits)+unit;
+}
+function preset(k){
+ presets[k].forEach((n,i)=>el(controls[i+4][0]).value=n);
+ updateLabels();renderBreath();
+}
+function reset(){
+ for(const [id,label,min,max,step,start] of controls)el(id).value=start;
+ el('power').value='0.0495';el('where').value='port';
+ updateLabels();renderHeat();renderBreath();
+}
+let timer;
+for(const [i,[id,label,min,max,step,start]] of controls.entries()){
+ const group=i<4?'heatControls':'breathControls';
+ el(group).insertAdjacentHTML('beforeend','<label><span>'+label+' <output id="'+id+'Value" for="'+id+'"></output></span><input type="range" id="'+id+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+start+'"></label>');
+ el(id).oninput=()=>{
+   updateLabels();
+   if(i<4)renderHeat();
+   else {clearTimeout(timer);timer=setTimeout(renderBreath,65);}
+ };
+}
+for(const k of Object.keys(presets))el(k).onclick=()=>preset(k);
+el('power').onchange=renderHeat;el('where').onchange=renderBreath;el('reset').onclick=reset;
+el('bars').innerHTML=['Left port','15 mm back','55 cm left'].map((title,i)=>'<div class="meter"><span>'+title+'</span><div class="track"><i style="width:'+100*counts[i]/counts[3]+'%"></i></div><strong>'+counts[i]+' / '+counts[3]+'</strong></div>').join('');
+reset();
+</script>
+</body>
+</html>
