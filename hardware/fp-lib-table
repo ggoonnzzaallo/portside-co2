@@ -1,0 +1,4 @@
+(fp_lib_table
+ (version 7)
+ (lib (name "Portside")(type "KiCad")(uri "${KIPRJMOD}/Portside.pretty")(options "")(descr "Portside prototype connector land"))
+)
