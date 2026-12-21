@@ -1,0 +1,22 @@
+baseline ['** Found 0 DRC violations **', '** Found 0 unconnected pads **', '** Found 0 Footprint errors **']
+Portside-A6.kicad_pcb vias 38 openings 118 minimum drill-to-opening margin (mm) 0.15
+
+via030 ['** Found 0 DRC violations **', '** Found 0 unconnected pads **', '** Found 0 Footprint errors **']
+Review (mm, ref, pad, net, X, Y) (0.125, 'C2', '1', '+3V3', 128.28, 93.65)
+Review (mm, ref, pad, net, X, Y) (0.135, 'C1', '2', 'GND', 122.5, 95.57)
+Review (mm, ref, pad, net, X, Y) (0.135, 'C6', '1', 'VSENS', 136.33, 93.65)
+Review (mm, ref, pad, net, X, Y) (0.145, 'C1', '1', 'VBUS', 124.03, 93.65)
+Portside-A6.kicad_pcb vias 38 openings 118 minimum drill-to-opening margin (mm) 0.125
+
+two_layer ['** Found 2 DRC violations **', '** Found 2 unconnected pads **', '** Found 0 Footprint errors **']
+[tracks_crossing]: Tracks crossing
+[track_dangling]: Track has unconnected end
+[unconnected_items]: Missing connection between items
+[unconnected_items]: Missing connection between items
+Odd-mode differential estimate. 0.18 mm traces, 35 um Cu. No reference-plane voids.
+height, gap um 99.4 320 ohms at 5 and 2.5 um pitch 90.76 91.0
+height, gap um 99.4 470 ohms at 5 and 2.5 um pitch 92.77 93.0
+height, gap um 99.4 1720 ohms at 5 and 2.5 um pitch 95.02 95.25
+height, gap um 710 320 ohms at 5 and 2.5 um pitch 146.99 147.27
+height, gap um 710 470 ohms at 5 and 2.5 um pitch 164.22 164.5
+height, gap um 710 1720 ohms at 5 and 2.5 um pitch 208.07 208.36
