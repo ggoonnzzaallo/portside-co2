@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -13 127 122" width="1016" height="976"><rect x="-7" y="-13" width="127" height="122" fill="#f4f6fa"/>
+<text x="0" y="-7" fill="#112936" font-size="3.6" font-family="Helvetica,Arial,sans-serif">PORTSIDE    /    A5      •      Fixture review</text>
+<text x="0" y="-2" fill="#112936" font-size="2" font-family="Helvetica,Arial,sans-serif">112.8 × 96 mm      /      0.8 mm FR-4      /      10 up      /      Top view      /      FOR REVIEW ONLY</text>
+<rect x="0.000" y="0.000" width="112.8" height="10" rx="0" fill="#326971"/>
+<rect x="0.000" y="86.000" width="112.8" height="10" rx="0" fill="#326971"/>
+<rect x="0.000" y="10.000" width="6" height="76" rx="0" fill="#326971"/>
+<rect x="53.400" y="10.000" width="6" height="76" rx="0" fill="#326971"/>
+<rect x="106.800" y="10.000" width="6" height="76" rx="0" fill="#326971"/>
+<circle cx="5" cy="5" r="1.0" fill="white"/>
+<circle cx="107.8" cy="5" r="1.0" fill="white"/>
+<circle cx="5" cy="91" r="1.0" fill="white"/>
+<circle cx="107.8" cy="91" r="1.0" fill="white"/>
+<circle cx="16" cy="5" r="1.5" fill="#19444e"/>
+<circle cx="16" cy="5" r="1.0" fill="#c7d5d6"/>
+<circle cx="16" cy="5" r="0.5" fill="#ffcc76"/>
+<circle cx="96.8" cy="5" r="1.5" fill="#19444e"/>
+<circle cx="96.8" cy="5" r="1.0" fill="#c7d5d6"/>
+<circle cx="96.8" cy="5" r="0.5" fill="#ffcc76"/>
+<circle cx="16" cy="91" r="1.5" fill="#19444e"/>
+<circle cx="16" cy="91" r="1.0" fill="#c7d5d6"/>
+<circle cx="16" cy="91" r="0.5" fill="#ffcc76"/>
+<rect x="24.000" y="10.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="36.000" y="10.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="24.000" y="24.800" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="36.000" y="24.800" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="24.000" y="39.600" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="36.000" y="39.600" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="24.000" y="54.400" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="36.000" y="54.400" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="24.000" y="69.200" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="36.000" y="69.200" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="24.000" y="84.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="36.000" y="84.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="86.800" y="10.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="74.800" y="10.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="86.800" y="24.800" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="74.800" y="24.800" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="86.800" y="39.600" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="74.800" y="39.600" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="86.800" y="54.400" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="74.800" y="54.400" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="86.800" y="69.200" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="74.800" y="69.200" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="86.800" y="84.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="74.800" y="84.000" width="2" height="2" rx="0" fill="#cf8138"/>
+<rect x="19.000" y="12.000" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="7.750" y="14.225" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="40.300" y="13.350" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="28.45" y="19.27" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">L1</text>
+<circle cx="14.549999999999997" cy="18.4" r="0.425" fill="#c04047"/>
+<rect x="19.000" y="26.800" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="7.750" y="29.025" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="40.300" y="28.150" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="28.45" y="34.07" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">L2</text>
+<circle cx="14.549999999999997" cy="33.2" r="0.425" fill="#c04047"/>
+<rect x="19.000" y="41.600" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="7.750" y="43.825" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="40.300" y="42.950" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="28.45" y="48.87" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">L3</text>
+<circle cx="14.549999999999997" cy="48.0" r="0.425" fill="#c04047"/>
+<rect x="19.000" y="56.400" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="7.750" y="58.625" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="40.300" y="57.750" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="28.45" y="63.67" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">L4</text>
+<circle cx="14.549999999999997" cy="62.800000000000004" r="0.425" fill="#c04047"/>
+<rect x="19.000" y="71.200" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="7.750" y="73.425" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="40.300" y="72.550" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="28.45" y="78.47" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">L5</text>
+<circle cx="14.549999999999997" cy="77.6" r="0.425" fill="#c04047"/>
+<rect x="61.400" y="12.000" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="93.800" y="14.225" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="62.400" y="13.350" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="81.25" y="19.27" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">R1</text>
+<circle cx="98.25" cy="18.4" r="0.425" fill="#c04047"/>
+<rect x="61.400" y="26.800" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="93.800" y="29.025" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="62.400" y="28.150" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="81.25" y="34.07" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">R2</text>
+<circle cx="98.25" cy="33.2" r="0.425" fill="#c04047"/>
+<rect x="61.400" y="41.600" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="93.800" y="43.825" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="62.400" y="42.950" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="81.25" y="48.87" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">R3</text>
+<circle cx="98.25" cy="48.0" r="0.425" fill="#c04047"/>
+<rect x="61.400" y="56.400" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="93.800" y="58.625" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="62.400" y="57.750" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="81.25" y="63.67" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">R4</text>
+<circle cx="98.25" cy="62.800000000000004" r="0.425" fill="#c04047"/>
+<rect x="61.400" y="71.200" width="32.4" height="12.8" rx="1" fill="#172f3a"/>
+<rect x="93.800" y="73.425" width="11.25" height="8.35" rx="0.38" fill="#abb6c3"/>
+<rect x="62.400" y="72.550" width="10.1" height="10.1" rx="0.65" fill="#edf4f6"/>
+<text x="81.25" y="78.47" fill="white" font-size="2.7" font-family="Helvetica,Arial,sans-serif">R5</text>
+<circle cx="98.25" cy="77.6" r="0.425" fill="#c04047"/>
+<text x="0" y="101" fill="#112936" font-size="2" font-family="Helvetica,Arial,sans-serif">Grey plugs point outwards. Red dots mark nominal body centers. Orange squares are solid tabs.</text>
+<text x="0" y="105" fill="#112936" font-size="2" font-family="Helvetica,Arial,sans-serif">End rails 10 mm, sides 6 mm    •    Router lanes 2 mm    •    Plug pockets 13 mm    •    Tip clearance 1.75 mm</text>
+</svg>
