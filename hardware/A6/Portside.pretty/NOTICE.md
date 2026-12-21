@@ -1,0 +1,3 @@
+KiCad library credits
+
+The standard package and test point footprints here derive from the KiCad 10.0.8 footprint libraries by KiCad contributors. See [upstream](https://gitlab.com/kicad/libraries/kicad-footprints), [KiCad library licensing and exception](https://www.kicad.org/libraries/license/) and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). These footprint derivatives retain the same terms. A6 widens fine legend strokes and removes the 0402 marks and test pad rings. Package names remain unchanged for BOM reconciliation. HRO and SCD40 have separate project-specific geometry.
